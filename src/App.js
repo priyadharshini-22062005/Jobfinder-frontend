@@ -39,7 +39,7 @@ function App() {
 
   return (
     
-      <div className={'App ${darkMode ? "dark" : "light"}'}>
+      <div className={`App ${darkMode ? "dark" : "light"}`}>
 
       <header>
 
