@@ -1,0 +1,122 @@
+.App.dark {
+  background: linear-gradient(to right, #1f1c2c, #928dab);
+  color: #fff;
+}
+
+.App.light {
+  background: linear-gradient(to right, #f2f2f2, #d9d9d9);
+  color: #000;
+}
+
+/* Mode toggle button */
+.mode-toggle {
+  padding: 6px 12px;
+  margin-left: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #ff6347;
+  color: #fff;
+  transition: all 0.3s;
+}
+
+.mode-toggle:hover {
+  transform: scale(1.05);
+  background-color: #ff4500;
+}
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, #1f1c2c, #928dab);
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+  color: #fff;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+  color: #00e0ff;
+}
+
+header p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.jobs-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.search-bar {
+  padding: 10px;
+  width: 250px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.filters {
+  margin: 10px 0 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.filters select {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.9rem;
+}
+
+.filters select:last-child {
+  background-color:#a29ac7;
+  color: #000;
+  font-weight: bold;
+}
+
+/* Glass effect for the header */
+header {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+/* Input + filters styling */
+.search-bar, .filters select {
+  transition: all 0.3s;
+}
+
+.search-bar:focus, .filters select:focus {
+  outline: none;
+  box-shadow: 0 0 8px #00e0ff;
+}
+
+/* Make jobs container responsive */
+.jobs-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .jobs-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-bar {
+    width: 80%;
+  }
+}
